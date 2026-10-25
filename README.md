@@ -191,14 +191,4 @@ If you found this project useful:
 📌 Quick Summary
 
 A complete ML pipeline + deployed application for thyroid cancer risk prediction, optimized for recall and built for real-world usability.
-:::
-
-⸻
-
-🚀 What Makes This “Premium”
-	•	✔ Badges (professional look)
-	•	✔ Architecture section
-	•	✔ Structured narrative
-	•	✔ Research + engineering balance
-	•	✔ Ready for recruiters / viva
 
